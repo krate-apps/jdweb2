@@ -89,7 +89,7 @@ test('language switch updates login title', async ({ page }) => {
 test('mobile bottom nav reaches settings', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await login(page)
-  await page.locator('nav[aria-label="jdweb"]').getByRole('link', { name: /settings|réglages/i }).click()
+  await page.getByRole('navigation', { name: /jdweb/i }).getByRole('link', { name: /settings|réglages/i }).click()
   await expect(page).toHaveURL(/settings/)
   await expect(page.getByRole('heading', { name: /settings|réglages/i })).toBeVisible()
 })
