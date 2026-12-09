@@ -90,7 +90,7 @@ docker compose up -d
 # → http://127.0.0.1:8787
 ```
 
-Images publish to GHCR as `ghcr.io/krate-apps/jdweb2` — tags <!-- jdweb-version -->1.2.2<!-- /jdweb-version --> and `:latest`. Mount `./data` for the database, secrets, staging, and library paths. Optional path prefix without rebuild:
+Images publish to GHCR as `ghcr.io/krate-apps/jdweb2` — tags <!-- jdweb-version -->2.0.0<!-- /jdweb-version --> and `:latest`. Mount `./data` for the database, secrets, staging, and library paths. Optional path prefix without rebuild:
 
 ```bash
 JDWEB2_BASE_PATH=/jdweb docker compose up -d
