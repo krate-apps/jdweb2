@@ -74,7 +74,7 @@ Adjust paths and ensure `pnpm build` has been run as that user (or deploy prebui
 
 ## Docker
 
-Default: pull the published image `ghcr.io/krate-apps/jdweb:1.2.2` (<!-- jdweb-version -->1.2.2<!-- /jdweb-version -->).
+Default: pull the published image `ghcr.io/krate-apps/jdweb2:1.2.2` (<!-- jdweb-version -->1.2.2<!-- /jdweb-version -->).
 
 ```bash
 cp .env.example .env   # optional
@@ -83,7 +83,7 @@ docker compose up -d
 
 Compose:
 
-- Uses `image: ghcr.io/krate-apps/jdweb:…` (updated on each release)
+- Uses `image: ghcr.io/krate-apps/jdweb2:…` (updated on each release)
 - Sets `JDWEB2_HOST=0.0.0.0` inside the container
 - Mounts `./data` → `/data` for SQLite, `secrets.env`, staging, and library dirs
 - Loads `.env` when present (override paths are set to `/data/...`)

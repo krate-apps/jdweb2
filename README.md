@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/krate-apps/jdweb/actions/workflows/ci.yml"><img src="https://github.com/krate-apps/jdweb/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <a href="https://github.com/krate-apps/jdweb/releases"><img src="https://img.shields.io/github/v/release/krate-apps/jdweb" alt="Release" /></a>
-  <a href="https://github.com/krate-apps/jdweb/pkgs/container/jdweb"><img src="https://img.shields.io/badge/GHCR-krate--apps%2Fjdweb-blue" alt="GHCR" /></a>
+  <a href="https://github.com/krate-apps/jdweb2/actions/workflows/ci.yml"><img src="https://github.com/krate-apps/jdweb2/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/krate-apps/jdweb2/releases"><img src="https://img.shields.io/github/v/release/krate-apps/jdweb2" alt="Release" /></a>
+  <a href="https://github.com/krate-apps/jdweb2/pkgs/container/jdweb2"><img src="https://img.shields.io/badge/GHCR-krate--apps%2Fjdweb2-blue" alt="GHCR" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT" /></a>
 </p>
 
@@ -22,8 +22,8 @@
   <a href="#why-jdweb2">Why JDWeb2</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#documentation">Documentation</a> ·
-  <a href="https://github.com/krate-apps/jdweb/wiki">Wiki</a> ·
-  <a href="https://github.com/krate-apps/jdweb/releases">Releases</a>
+  <a href="https://github.com/krate-apps/jdweb2/wiki">Wiki</a> ·
+  <a href="https://github.com/krate-apps/jdweb2/releases">Releases</a>
 </p>
 
 ---
@@ -90,7 +90,7 @@ docker compose up -d
 # → http://127.0.0.1:8787
 ```
 
-Images publish to GHCR as `ghcr.io/krate-apps/jdweb` — tags <!-- jdweb-version -->1.2.2<!-- /jdweb-version --> and `:latest`. Mount `./data` for the database, secrets, staging, and library paths. Optional path prefix without rebuild:
+Images publish to GHCR as `ghcr.io/krate-apps/jdweb2` — tags <!-- jdweb-version -->1.2.2<!-- /jdweb-version --> and `:latest`. Mount `./data` for the database, secrets, staging, and library paths. Optional path prefix without rebuild:
 
 ```bash
 JDWEB2_BASE_PATH=/jdweb docker compose up -d
@@ -120,7 +120,7 @@ curl -sS -X POST http://127.0.0.1:8787/api/setup/admin \
 | **Get started** | [Installation](docs/Installation.md) · [Configuration](docs/Configuration.md) · [Running](docs/Running.md)                                 |
 | **Secure it**   | [Reverse proxy](docs/Reverse-proxy.md) · [Authentication](docs/Authentication.md)                                                          |
 | **Day-to-day**  | [Destinations & mover](docs/Destinations-and-library-mover.md) · [Webhooks](docs/Webhooks.md) · [Troubleshooting](docs/Troubleshooting.md) |
-| **Reference**   | [API](docs/API.md) · [Releases](docs/Release.md) · [Wiki](https://github.com/krate-apps/jdweb/wiki)                                        |
+| **Reference**   | [API](docs/API.md) · [Releases](docs/Release.md) · [Wiki](https://github.com/krate-apps/jdweb2/wiki)                                        |
 
 ## Disclaimer
 

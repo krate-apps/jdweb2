@@ -3,7 +3,7 @@
 ## Quick start
 
 ```bash
-git clone https://github.com/krate-apps/jdweb.git
+git clone https://github.com/krate-apps/jdweb2.git
 cd jdweb
 pnpm install
 pnpm build && pnpm start
@@ -46,7 +46,7 @@ Vite UI: `http://127.0.0.1:5173` (proxies `/api` to the server). Do **not** expo
 
 ## Docker
 
-Published images: `ghcr.io/krate-apps/jdweb:1.2.2` (<!-- jdweb-version -->1.2.2<!-- /jdweb-version -->, also `:latest`) from `main` releases; rolling `:develop` from the `develop` branch.
+Published images: `ghcr.io/krate-apps/jdweb2:1.2.2` (<!-- jdweb-version -->1.2.2<!-- /jdweb-version -->, also `:latest`) from `main` releases; rolling `:develop` from the `develop` branch.
 
 ```bash
 cp .env.example .env   # optional; secrets auto-create under the data volume

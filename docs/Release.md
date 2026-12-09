@@ -2,7 +2,7 @@
 
 jdweb versions with **semantic-release** on pushes to **`main` only**, after the CI `check` job succeeds (same workflow: `.github/workflows/ci.yml`). PRs and other branches never release. CI and release never run in parallel on the same ref.
 
-Pushes to **`develop`** run `check`, then publish a rolling Docker image `ghcr.io/krate-apps/jdweb:develop` (plus `develop-<sha>`). No semver release on `develop`.
+Pushes to **`develop`** run `check`, then publish a rolling Docker image `ghcr.io/krate-apps/jdweb2:develop` (plus `develop-<sha>`). No semver release on `develop`.
 
 ## Version rules
 
@@ -14,7 +14,7 @@ Pushes to **`develop`** run `check`, then publish a rolling Docker image `ghcr.i
 | type with `!` (breaking)                                    | major      |
 | `chore`, `docs`, `test`, `ci`, `build`, `style`, `refactor` | no release |
 
-Current published image: `ghcr.io/krate-apps/jdweb:1.2.2` (<!-- jdweb-version -->1.2.2<!-- /jdweb-version -->).
+Current published image: `ghcr.io/krate-apps/jdweb2:1.2.2` (<!-- jdweb-version -->1.2.2<!-- /jdweb-version -->).
 
 ## What a release does
 
@@ -22,7 +22,7 @@ Current published image: `ghcr.io/krate-apps/jdweb:1.2.2` (<!-- jdweb-version --
 2. Updates `CHANGELOG.md`
 3. Updates the GHCR tag in `docker-compose.yml` and docs
 4. Creates git tag `vX.Y.Z` and a GitHub Release
-5. Builds and pushes `ghcr.io/krate-apps/jdweb:X.Y.Z` and `:latest`
+5. Builds and pushes `ghcr.io/krate-apps/jdweb2:X.Y.Z` and `:latest`
 
 | Branch                     | Image tags                        |
 | -------------------------- | --------------------------------- |
